@@ -1,0 +1,12 @@
+D:\prj\SalesManagement\src\Sales.Core\bin\Debug\net8.0\Sales.Core.deps.json
+D:\prj\SalesManagement\src\Sales.Core\bin\Debug\net8.0\Sales.Core.dll
+D:\prj\SalesManagement\src\Sales.Core\bin\Debug\net8.0\Sales.Core.pdb
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.csproj.AssemblyReference.cache
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.AssemblyInfoInputs.cache
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.AssemblyInfo.cs
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.csproj.CoreCompileInputs.cache
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.dll
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\refint\Sales.Core.dll
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\Sales.Core.pdb
+D:\prj\SalesManagement\src\Sales.Core\obj\Debug\net8.0\ref\Sales.Core.dll

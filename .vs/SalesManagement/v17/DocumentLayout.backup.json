@@ -1,0 +1,525 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prj\\SalesManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|d:\\prj\\salesmanagement\\src\\sales.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|solutionrelative:src\\sales.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|d:\\prj\\salesmanagement\\src\\sales.core\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|solutionrelative:src\\sales.core\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|d:\\prj\\salesmanagement\\src\\sales.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|solutionrelative:src\\sales.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\viewcomponents\\categorysidebarviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\viewcomponents\\categorysidebarviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\shared\\components\\categorysidebar\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\shared\\components\\categorysidebar\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|d:\\prj\\salesmanagement\\src\\sales.core\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8DEB42F-C399-4F34-8EB8-5ED983C7B16F}|src\\Sales.Core\\Sales.Core.csproj|solutionrelative:src\\sales.core\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B6B220-7582-4D9A-95B0-F6F74EEB35A2}|src\\Sales.Api\\Sales.Api.csproj|d:\\prj\\salesmanagement\\src\\sales.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6B6B220-7582-4D9A-95B0-F6F74EEB35A2}|src\\Sales.Api\\Sales.Api.csproj|solutionrelative:src\\sales.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6B6B220-7582-4D9A-95B0-F6F74EEB35A2}|src\\Sales.Api\\Sales.Api.csproj|d:\\prj\\salesmanagement\\src\\sales.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6B6B220-7582-4D9A-95B0-F6F74EEB35A2}|src\\Sales.Api\\Sales.Api.csproj|solutionrelative:src\\sales.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|d:\\prj\\salesmanagement\\src\\sales.web\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3F00FB93-F50A-4A9C-89FE-A66ED6CF43DA}|src\\Sales.Web\\Sales.Web.csproj|solutionrelative:src\\sales.web\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategorySidebarViewComponent.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\ViewComponents\\CategorySidebarViewComponent.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\ViewComponents\\CategorySidebarViewComponent.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\ViewComponents\\CategorySidebarViewComponent.cs",
+              "RelativeToolTip": "src\\Sales.Web\\ViewComponents\\CategorySidebarViewComponent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:48:51.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:58:37.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T15:53:17.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:54:30.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Program.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Program.cs*",
+              "RelativeToolTip": "src\\Sales.Web\\Program.cs*",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:34:52.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Core\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "src\\Sales.Core\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:06:05.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Core\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\Sales.Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T15:06:18.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\Components\\CategorySidebar\\Default.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Shared\\Components\\CategorySidebar\\Default.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\Components\\CategorySidebar\\Default.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Shared\\Components\\CategorySidebar\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:49:48.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Core\\Models\\Category.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\Category.cs",
+              "RelativeToolTip": "src\\Sales.Core\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:51:36.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Core\\Models\\Product.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Core\\Models\\Product.cs",
+              "RelativeToolTip": "src\\Sales.Core\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:11:31.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Controllers\\CategoryController.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:58:05.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwCIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:04:30.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Category\\Index.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAkwDYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:59:00.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\CartController.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:59:13.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:13:48.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:59:44.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:00:00.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "src\\Sales.Web\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-02T17:03:11.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:58:32.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:52:17.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:58:36.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:00:02.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:49:22.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "src\\Sales.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:48:29.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T16:46:55.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\appsettings.json",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\appsettings.json",
+              "RelativeToolTip": "src\\Sales.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T15:27:45.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Sales.Api\\appsettings.json",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Sales.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T15:27:41.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\appsettings.Development.json",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Sales.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T15:28:21.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Sales.Api\\appsettings.Development.json",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Api\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Sales.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-02T15:30:01.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Sales.Web\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\prj\\SalesManagement\\src\\Sales.Web\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "src\\Sales.Web\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T14:59:10.561Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
